@@ -1,0 +1,19 @@
+App Name: Appointment Booking (Mini)
+
+Features:
+- Form with:
+  - Date input
+  - Time input
+  - Name input
+- Button to book appointment
+- List of booked appointments
+
+Behavior:
+- New booking appears immediately in the list
+- Appointments are sorted by date/time
+- Empty fields are not allowed
+
+Constraints:
+- No editing or deleting
+- No persistence
+- Single page
