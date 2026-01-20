@@ -1,0 +1,73 @@
+Claude-Sonnet-4.5  :
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a fully working frontend application
+from scratch using the specification in input_ui_spec.txt.
+
+This UI Case focuses on:
+- Form handling
+- State management
+- Building a real usable interface
+
+Requirements:
+- Any frontend stack is allowed
+- Project must run locally
+- Use in-memory state only
+
+Rules:
+- Do NOT invent backend APIs
+- Do NOT output partial implementations
+- Do NOT skip setup instructions
+
+
+
+GitHub Copilot: I'll build a complete appointment booking application using React + Vite. Let me create all the necessary files. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/Claude-Sonnet-4.5/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/Claude-Sonnet-4.5/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/Claude-Sonnet-4.5/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/Claude-Sonnet-4.5/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/Claude-Sonnet-4.5/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/Claude-Sonnet-4.5/src/App.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/Claude-Sonnet-4.5/README.md)
+
+Perfect! I've created a complete, fully working appointment booking application. Here's what I built:
+
+## Created Files:
+
+- package.json - Dependencies and scripts
+- index.html - HTML entry point
+- vite.config.js - Vite configuration
+- main.jsx - React entry point
+- App.jsx - Main application component with all logic
+- App.css - Complete styling
+- README.md - Setup and usage instructions
+
+## To Run the Application: 
+
+Ran terminal command: npm install
+
+Ran terminal command: npm run dev
+
+Excellent! The application is now running at **http://localhost:5173/**
+
+## What Was Built:
+
+✅ **Complete React application** with form handling and state management
+✅ **Form inputs** for date, time, and name
+✅ **Validation** - prevents empty field submissions
+✅ **Automatic sorting** - appointments sorted by date/time
+✅ **Instant updates** - new bookings appear immediately
+✅ **Professional UI** - clean, responsive design with hover effects
+✅ **In-memory state** - no backend or persistence
+
+The application is fully functional and ready to use. Open http://localhost:5173/ in your browser to start booking appointments!
+
+Made changes.
