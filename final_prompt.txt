@@ -1,0 +1,21 @@
+Prompt
+You are a frontend developer.
+
+Your task is to build a fully working frontend application
+from scratch using the specification in input_ui_spec.txt.
+
+This UI Case focuses on:
+- Form handling
+- State management
+- Building a real usable interface
+
+Requirements:
+- Any frontend stack is allowed
+- Project must run locally
+- Use in-memory state only
+
+Rules:
+- Do NOT invent backend APIs
+- Do NOT output partial implementations
+- Do NOT skip setup instructions
+
