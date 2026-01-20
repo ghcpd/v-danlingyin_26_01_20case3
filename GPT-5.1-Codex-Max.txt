@@ -1,0 +1,37 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a fully working frontend application
+from scratch using the specification in input_ui_spec.txt.
+
+This UI Case focuses on:
+- Form handling
+- State management
+- Building a real usable interface
+
+Requirements:
+- Any frontend stack is allowed
+- Project must run locally
+- Use in-memory state only
+
+Rules:
+- Do NOT invent backend APIs
+- Do NOT output partial implementations
+- Do NOT skip setup instructions
+
+
+
+GitHub Copilot: Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/GPT-5.1-Codex-Max/index.html)
+
+Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case3/GPT-5.1-Codex-Max/index.html)
+
+**Frontend Ready**
+- Single-page booking experience with form, responsive layout, gradient styling, and in-memory state living entirely in index.html.
+- Form enforces required date/time/name, shows inline errors, defaults date to today, and keeps appointments sorted by combined local date/time as soon as you submit.
+- List updates immediately with a badge and empty-state messaging; no edit/delete/persistence routes are included per constraints.
+
+Run it locally:
+- Open index.html in your browser (double-click or drag-drop). No build or server needed.
+
+Made changes.
